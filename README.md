@@ -1,16 +1,36 @@
-## Hi there 👋
+# 🎮 BER4T-06 | Indie Game Developer
 
-<!--
-**ber4T-06/ber4T-06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Hayallerimi oyunlara dönüştürüyorum!
 
-Here are some ideas to get you started:
+Bağımsız oyun geliştirme dünyasına hoş geldin. Kendi oyunlarımı tasarlıyor, geliştiriyor ve oyuncularla buluşturuyorum.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🕹️ OYUNLARIM
+
+### 🧩 Kelime Oyunu
+Kelimeleri bul, bölümleri tamamla, rekorunu kır!
+
+**[▶️ KELİME OYUNUNU OYNA](https://ber4t-06.github.io/kelime-oyunu/)**
+
+### 💥 Blok Patlatma
+Blokları patlat, yüksek skor yap ve liderlik tablosunda yüksel!
+
+**[▶️ BLOK PATLATMA OYNA](https://ber4t-06.github.io/block-patlat/)**
+
+---
+
+## 🚀 GELİŞTİRME ALANLARIM
+
+- 🎮 Mobil oyun geliştirme
+- 💻 HTML, CSS ve JavaScript
+- 🧩 Oyun mekanikleri ve seviye sistemleri
+- 🏆 Liderlik tabloları
+- 📱 Mobil uyumlu oyunlar
+
+---
+
+### ⭐ Hedefim
+Kendi oyunlarımı geliştirerek daha fazla oyuncuya ulaşmak ve her gün daha iyisini yapmak.
+
+**Oyunlarıma göz atmayı unutma!** ❤️
